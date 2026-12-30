@@ -30,7 +30,7 @@
         "snowtransfer": "^0.20.0",
         "turndown": "^7.2.5",
         "ua-parser-js": "^2.0.11",
-        "undici": "^6.29.2",
+        "undici": "^8.14.1",
         "uuid": "^14.0.3",
         "ws": "^8.23.4"
     },
